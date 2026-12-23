@@ -1,0 +1,7 @@
+Uniform current: 241 phases, absolute error below 1e-13
+Moments: 3/5 9/20 local fraction: 14/45
+Moments: 3/5 9/20 local fraction: 9/25
+Moments: 3/5 9/20 local fraction: 0
+One-width lower bound: 1/5
+Lower bound with errors and outliers: 79/450
+Speed limits (km/s): 83.26 151.74
